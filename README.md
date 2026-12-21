@@ -2,7 +2,9 @@
 
 用一个 HTML 文件，在浏览器里模拟 HueLeaf Lite 墨水屏的显示效果。调整构图和色彩后，可以导出 **PNG 预览图**，也可以直接生成固件使用的 **BIN 像素数据**。
 
-**[下载单文件 HTML](https://github.com/WardHard/HueLeaf-Lite-Monitor/raw/refs/heads/main/HueLeaf-Lite-monitor.html)** · 保存后用浏览器打开即可。无需安装，支持离线使用，图片只在本机处理。
+**[下载 ZIP](https://github.com/WardHard/HueLeaf-Lite-Monitor/archive/refs/heads/main.zip)**，解压后双击 `HueLeaf-Lite-monitor.html` 即可使用。无需安装，支持离线使用，图片只在本机处理。
+
+只想保留一个文件？右键点击 [单文件 HTML](https://github.com/WardHard/HueLeaf-Lite-Monitor/raw/refs/heads/main/HueLeaf-Lite-monitor.html)，选择「链接另存为」，保留 `.html` 后缀。直接点击时，浏览器可能会显示源码。
 
 ![蓝鲸示例在 E6 彩色屏上的 64 色快刷预览，右侧可调整色阶、抖动和颜色](./docs/preview.png)
 
