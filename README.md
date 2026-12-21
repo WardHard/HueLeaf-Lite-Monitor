@@ -2,13 +2,11 @@
 
 用一个 HTML 文件，在浏览器里模拟 HueLeaf Lite 墨水屏的显示效果。调整构图和色彩后，可以导出 **PNG 预览图**，也可以直接生成固件使用的 **BIN 像素数据**。
 
-**[下载 ZIP](https://github.com/WardHard/HueLeaf-Lite-Monitor/archive/refs/heads/main.zip)**，解压后双击 `HueLeaf-Lite-monitor.html` 即可使用。无需安装，支持离线使用，图片只在本机处理。
-
-只想保留一个文件？右键点击 [单文件 HTML](https://github.com/WardHard/HueLeaf-Lite-Monitor/raw/refs/heads/main/HueLeaf-Lite-monitor.html)，选择「链接另存为」，保留 `.html` 后缀。直接点击时，浏览器可能会显示源码。
+**[下载单文件 HTML](https://github.com/WardHard/HueLeaf-Lite-Monitor/raw/refs/heads/main/HueLeaf-Lite-monitor.html)** · 保存后用浏览器打开即可。无需安装，支持离线使用。
 
 ![蓝鲸示例在 E6 彩色屏上的 64 色快刷预览，右侧可调整色阶、抖动和颜色](./docs/preview.png)
 
-## 试一张图
+## 快速上手
 
 1. 选下方的**蓝鲸**或**拿铁**，也可以拖入、粘贴或一次导入多张图片。
 2. 拖动画面调整位置，滚轮或双指缩放。选「铺满」裁去多余边缘，选「适应」保留整张图并补白。
@@ -32,6 +30,7 @@
 黑白模式的代码为 `mono1`。例如，蓝鲸按默认设置导出后，文件名为 `蓝鲸-240x240-e6f6.bin`，大小为 43,200 字节。
 
 > 模拟器使用内置色板预览静态画面。环境光、屏幕批次和刷新状态都会影响实屏观感。导入的图片和调整记录仅在当前页面保留，刷新或关闭前请先导出。
+> 本模拟器针对HueLeaf Lite进行适配，但模拟效果并不能代表实屏效果，请知悉。
 
 ## 许可证
 
